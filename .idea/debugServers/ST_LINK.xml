@@ -1,0 +1,13 @@
+<component name="DebugServers">
+  <stlink-debug-target name="ST-LINK" uniqueID="9fc7ab7b-3d95-41d9-a14c-16ac892c9058" selected="true">
+    <debugger version="1">
+      <debugger kind="GDB" isBundled="true" />
+      <env />
+    </debugger>
+    <gdbserver exe="D:\STM32CLT\STM32CubeCLT_1.17.0\STLink-gdb-server\bin\ST-LINK_gdbserver.exe" programmer="D:\STM32CLT\STM32CubeCLT_1.17.0\STM32CubeProgrammer\bin" />
+    <st-link />
+    <device interface="SWD" />
+    <connection extended-remote="false" port="61234" warmup-ms="500" />
+    <swo enabled="false" port="61235" />
+  </stlink-debug-target>
+</component>
